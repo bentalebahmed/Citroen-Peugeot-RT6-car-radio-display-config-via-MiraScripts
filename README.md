@@ -131,7 +131,7 @@ copy and paste without " ".
 
 When you are done, click "Save" and remove the "System Volume Information" file, plug the pen drive and execute the write command, restart your RT6 with a long press (till it turns off) on the CD eject button, don't forget to remove the pen drive. Now, everything should work, and your RT6 is restored.
 
-Another option you may want to activate is the oil and cooling water temperature, the tire air status (works for certain cars only), and car alerts. To do so check the option "1.12:Trip data", the sub-options are self-explained, and you can set them either to 0=deactivate or 1=actiate.
+Another option you may want to activate is the oil and cooling water temperature, the tire air status (works for certain cars only), and car alerts. To do so check the option "1.12:Trip data", the sub-options are self-explained, and you can set them either to 0=deactivate or 1=activate.
 
 
 
