@@ -134,4 +134,11 @@ When you are done, click "Save" and remove the "System Volume Information" file,
 Another option you may want to activate is the oil and cooling water temperature, the tire air status (works for certain cars only), and car alerts. To do so check the option "1.12:Trip data", the sub-options are self-explained, and you can set them either to 0=deactivate or 1=activate.
 
 
+Sometimes the OK/Yes button is this roller button
+
+
+  ![](https://github.com/bentalebahmed/Citroen-Peugeot-RT6-car-radio-display-config-via-MiraScripts/blob/main/Figs/Ok-Button.png)
+
+
+
 
